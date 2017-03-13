@@ -1,24 +1,17 @@
 #Synopsis
 
-Game name: I’ll catch you!
+Game name: CoolCat
 
-Short description:
+The Game:
 
-In the game, you are a cat, who is trying to catch the red dot. The game is a 2D platformer. As the player you control the cat and try to catch the dot. For some reason the cat also has a machine gun. The base idea of the game is to get through the levels as fast as possible.
-Cat, machine gun, platforming, changing levels.
+You play as a cat who tries to catch his nemesis, the Red Dot, while dealing with other enemies that appear in his way. The cat destroys his enemies with his trusty machine gun. The cat is so cool that he even has sunglasses. The game is a 2D platformer where the cat navigates through different kinds of terrain. Each level in the game has its own setting and the game also features a boss level. The game features multiple different types of power-ups, for example catnip that freezes time. Killing enemies and collecting pick-ups gives the player points. The player also gets more points the faster they complete the level. The game will also feature character customization such as different sunglasses for the cat. The target groups for this game are mainly crazy cat ladies and people who like platformers.
 
 Development:
-We are making this game because the idea is compelling. The core motivation to make this game was that there is not enough cat games and to learn about game development. The initial goal is to make at least one playable level.
 
-Background:
+We want to make the game because it is so cool.(The cool cat told us to do it. Please send help!) The goals for this project are to learn about game development and project work. The first goals for the game are to have the movement and platforming working as smoothly as possible. 
 
-The cat was living a peaceful life until one day he saw a red dot and felt like he needed to catch it.
-
-Target group:
-
-Gamers who like platformers. Everybody wants to play this game because everybody loves cats.
 
 Methods:
 
-The game will mainly be developed with Unity. The game engine will be the Unity engine. The main programming language will be C#. Github will be used for version control. Slack for communication. The artwork is going to be simple 2D graphics. The team consists of a project manager, two programmers, an artist and a game designer. It will take approx. two months to make this game. 
+The game will mainly be developed with Unity and the game engine will be the Unity engine. The main programming language will be C#. GitHub will be used for version control. Slack for communication. The artwork is going to be simple 2D graphics. The team consists of a project manager, two programmers, an artist and a game designer. It will take approx. two months to make this game and the development time is divided to sprints. 
 
