@@ -41,13 +41,9 @@ The game is an animal-themed story-driven 2D platformer-shooter
 
 The story starts when our hero is relaxing, drinking wine and smoking "catnip joints". Then suddenly a red dot appears. The cat is confused about the sudden appearance of the dot and decides to investigate. On the way to uncover the truth about the red dot, our hero faces many different enemies and obstacles which he has to solve. At the end our hero finds his old enemy, the dog, who was behind the red dot and used it to enslave the other cats.
 
-## Gameplay (Brief)
+## Gameplay 
 
-
-
-## Gameplay (Detailed)
-
-
+[Paper prototype](https://www.youtube.com/watch?v=UtswV7eoRaA)
 
 ## Assets Needed
 
