@@ -6,6 +6,8 @@ This is the game design document for development team Nakkikissa's CoolCat, a re
 
 ## Theme / Setting / Genre
 
+The game is an animal-themed story-driven 2D platformer-shooter
+
 ## Core Gameplay Mechanics Brief
 
 ## Targeted platforms
