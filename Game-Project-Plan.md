@@ -26,3 +26,13 @@ The team will be using Slack to communicate. The team will also use Trello.
 
 ### Risk management
 
+| RiskID| Description | Severity | Probability | Consequences |
+|-------|-------------|----------|-------------|--------------|
+| RIS01 | Sickness | 2 | 3 | The person in question informs others in Slack as soon as possible |
+| RIS02 | Team member loses interest and drops out | 5 | 1 | Re-organize project |
+| RIS03 | Hardware/Software not available | 4 | 2 | Find substitutive hw/sw |
+| RIS04 | Workstations are not working properly | 2 | 2 | Inform IT-support |
+| RIS05 | Documents aren't up to date | 2 | 3 | Update wiki and make sure it is kept up to date |
+| RIS06 | Project is not finished on time | 4 | 2 | Think about what went wrong and do better next time |
+| RIS07 | Finished game doesn't match the specification | 1 | 2 | Refer to the specification and find out what went wrong |
+
