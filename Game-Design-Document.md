@@ -26,13 +26,17 @@ This is the game design document for development team Nakkikissa's Cool Cat - a 
 
 ### Example mechanic 3
 
-## Story (Brief)
+## Story
 
-## Story (Detailed)
+
 
 ## Gameplay (Brief)
 
+
+
 ## Gameplay (Detailed)
+
+
 
 ## Assets Needed
 
