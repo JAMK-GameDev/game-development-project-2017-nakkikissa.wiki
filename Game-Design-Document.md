@@ -49,6 +49,8 @@ The story starts when our hero is relaxing, drinking wine and smoking "catnip jo
 
 ### 2D
 
+[Some concept art](https://jamk-it.slack.com/files/hannaahonen/F4J1WAX2Q/img_20170314_124037.jpg)
+
 ### 3D
 
 ### Sound
