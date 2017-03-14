@@ -20,6 +20,14 @@ This is the game design document for development team Nakkikissa's CoolCat, a re
 
 ## Core Gameplay Mechanics (Detailed)
 
+**Movements**
+
+* A = Move left
+* D = Move right
+* Space and W = Jump
+* Mouse = Aiming
+* Mouse left button = Shoot 
+
 ### Example mechanic 1
 
 ### Example mechanic 2
