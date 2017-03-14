@@ -12,6 +12,8 @@ The game is an animal-themed story-driven 2D platformer-shooter
 
 ## Targeted platforms
 
+PC/WebGL
+
 ## Monetization model (Brief/Document)
 
 ## Project Scope
