@@ -1,4 +1,4 @@
-# CoolCat-game (wip)
+## CoolCat-game (wip)
 
 
 ### Project objectives
@@ -18,8 +18,11 @@ The objective is to create a 2D-platformer using Unity.
 
 ### Communication plan
 
+The team will be using Slack to communicate. The team will also use Trello.
 
 ### Task list
 
 
+
 ### Risk management
+
