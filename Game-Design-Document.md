@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is the game design document for development team Nakkikissa's Cool Cat - a revolutionary platformer. 
+This is the game design document for development team Nakkikissa's CoolCat, a revolutionary platformer - shooter. 
 
 ## Theme / Setting / Genre
 
