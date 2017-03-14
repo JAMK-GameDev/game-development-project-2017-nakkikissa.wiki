@@ -27,6 +27,7 @@ This is the game design document for development team Nakkikissa's CoolCat, a re
 * Space and W = Jump
 * Mouse = Aiming
 * Mouse left button = Shoot 
+* Ctrl = Use speed boost
 
 ### Example mechanic 1
 
