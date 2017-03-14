@@ -28,7 +28,7 @@ This is the game design document for development team Nakkikissa's CoolCat, a re
 
 ## Story
 
-
+The story starts when our hero is relaxing, drinking wine and smoking "catnip joints". Then suddenly a red dot appears. The cat is confused about the sudden appearance of the dot and decides to investigate. On his way to catch the dot, he encounters enemies.
 
 ## Gameplay (Brief)
 
