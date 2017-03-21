@@ -6,25 +6,29 @@ This is the game design document for development team Nakkikissa's CoolCat, a re
 
 ## Theme / Setting / Genre
 
-The game is an animal-themed story-driven 2D platformer-shooter
+The game is an animal-themed story-driven 2D platformer-shooter set in a dark city full of dangers.
 
-## Core Gameplay Mechanics Brief
+## Core Gameplay Mechanics 
+Jumping, shooting, pickups, 
 
 ## Targeted platforms
 
 PC/WebGL
 
-## Monetization model (Brief/Document)
+# Project Scope
+The team's objective is to make Cool Cat as finalized as possible in the given time frame. The delivered end product will at least have one playable level which includes catnip for the player to pick up, rats to shoot and platforms to jump on to. 
 
-## Project Scope
+### Milestones
+1. Project work starts officially--21.3
+2. 
+3.
 
-## Project Description (Brief):
+### Technical requirements
+* The game must meet the requirements for the TTOW0211-221-game-development course.
 
-
-
-## Project Description (Detailed)
-
-## Core Gameplay Mechanics (Detailed)
+### Limits and exclusions
+TBA
+# Project Description 
 
 **Movements**
 
@@ -36,10 +40,13 @@ PC/WebGL
 * Ctrl = Use speed boost
 
 ### Example mechanic 1
+An uncatchable lazer dot that the player follows throughout the game.
 
 ### Example mechanic 2
+Jump from platform to platform.
 
 ### Example mechanic 3
+Pick up boosts.
 
 ## Story
 
@@ -50,7 +57,7 @@ The story starts when our hero is relaxing, drinking wine and smoking "catnip jo
 [Paper prototype](https://www.youtube.com/watch?v=UtswV7eoRaA)
 
 ## Assets Needed
-
+Computers, software(Unity, Visual Studio, ...), contraptions for making artwork and music.
 ### 2D
 
 [Some concept art](https://jamk-it.slack.com/files/hannaahonen/F4J1WAX2Q/img_20170314_124037.jpg)
