@@ -15,8 +15,11 @@ Jumping, shooting, pickups,
 
 PC/WebGL
 
-# Project Scope
+## Project Scope
 The team's objective is to make Cool Cat as finalized as possible in the given time frame. The delivered end product will at least have one playable level which includes catnip for the player to pick up, rats to shoot and platforms to jump on to. 
+
+### Assets Needed
+Computers, software(Unity, Visual Studio, ...), contraptions for making artwork and music.
 
 ### Milestones
 1. Project work starts officially--21.3
@@ -28,7 +31,10 @@ The team's objective is to make Cool Cat as finalized as possible in the given t
 
 ### Limits and exclusions
 TBA
-# Project Description 
+## Project Description 
+The purpose of the project is to make a game for the TTOW0211-221-game-development course. Each team member was assigned a spesific role and the project work will be done according to those roles. Team Nakkikissa is working on Cool Cat -a platformer - shooter that will revolutionize the platformer genre.
+
+## Mechanics and gameplay
 
 **Movements**
 
@@ -56,8 +62,7 @@ The story starts when our hero is relaxing, drinking wine and smoking "catnip jo
 
 [Paper prototype](https://www.youtube.com/watch?v=UtswV7eoRaA)
 
-## Assets Needed
-Computers, software(Unity, Visual Studio, ...), contraptions for making artwork and music.
+
 ### 2D
 
 [Some concept art](https://jamk-it.slack.com/files/hannaahonen/F4J1WAX2Q/img_20170314_124037.jpg)
