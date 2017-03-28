@@ -22,6 +22,24 @@ The team will be using Slack to communicate. The team will also use Trello.
 
 ### Task list
 
+| Job | Assignee | Done |
+|------|------|-------|
+| Enemy logic | Samuli |  |
+| Camera/Red Dot | Hanna |  |
+| Jumping | Markus |  |
+| Shooting | Markus |  |
+| Bossfight | ------ |  |
+| Power Ups | ------ |  |
+|UI|------||
+|Ammo count and reloading|------||
+|Music|Samuli||
+|Sound effects|Mikko||
+|Game slowdown by damage|------||
+|Level(s)|Santeri||
+|Graphics|Miro||
+
+
+
 ![jee](https://github.com/JAMK-GameDev/game-development-project-2017-nakkikissa/blob/master/Capture.PNG)
 
 ### Risk management
