@@ -22,7 +22,7 @@ The team will be using Slack to communicate. The team will also use Trello.
 
 ### Task list
 
-
+![jee](https://github.com/JAMK-GameDev/game-development-project-2017-nakkikissa/blob/master/Capture.PNG)
 
 ### Risk management
 
