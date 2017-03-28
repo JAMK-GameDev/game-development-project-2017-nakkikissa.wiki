@@ -2,24 +2,25 @@
 
 ## Overview
 
-This is the game design document for development team Nakkikissa's CoolCat, a revolutionary platformer - shooter. 
+This is the game design document for development team Nakkikissa's CoolCat, a revolutionary platformer - shooter. Cool Cat follows Cool Cat, our hero and main character. The percieved main objective is to catch the ever annoying red dot that has been tormenting Cool Cat and all cats world wide. As the game progresses, the real villain will be revealed.
 
 ## Theme / Setting / Genre
 
 The game is an animal-themed story-driven 2D platformer-shooter set in a dark city full of dangers.
 
 ## Core Gameplay Mechanics 
-Jumping, shooting, pickups, 
+The player is able to shoot incoming enemies with a gun. All levels contain different amounts of pick up items for the player to gather. These pick ups will act as different boosts and effects that will give Cool Cat some unique abilities and boost his/her attributes. As a platformer, the game will have core elements from the platformer genre eg. jumping on platforms, deadly gaps to fall into, and a plethora of enemies trying to kill you. Additionally, all levels will scroll automatically so if you can't keep up, you die. The funniest mechanic however is the uncatchable red dot that torments Cool Cat. 
+
 
 ## Targeted platforms
 
 PC/WebGL
 
 ## Project Scope
-The team's objective is to make Cool Cat as finalized as possible in the given time frame. The delivered end product will at least have one playable level which includes catnip for the player to pick up, rats to shoot and platforms to jump on to. 
+The team's objective is to make Cool Cat as finalized as possible in the given time frame. The delivered end product will at least have one playable level which includes catnip for the player to pick up, rats to shoot and platforms to jump on to as well as a red dot to follow as a main objective. 
 
 ### Assets Needed
-Computers, software(Unity, Visual Studio, ...), contraptions for making artwork and music.
+Computers, software(Unity, Visual Studio, ...), version control, contraptions for making artwork and music.
 
 ### Milestones
 1. Project work starts officially--21.3
