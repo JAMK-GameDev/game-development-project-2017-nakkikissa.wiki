@@ -23,7 +23,7 @@ The team's objective is to make Cool Cat as finalized as possible in the given t
 Computers, software(Unity, Visual Studio, ...), version control, contraptions for making artwork and music.
 
 ### Milestones
-1. Project work starts officially--21.3
+1. First github push--28.3
 2. 
 3.
 
@@ -31,7 +31,15 @@ Computers, software(Unity, Visual Studio, ...), version control, contraptions fo
 * The game must meet the requirements for the TTOW0211-221-game-development course.
 
 ### Limits and exclusions
-TBA
+Because this project is a part of Jamk's TTOW0211-221-game-development course, the team will not have time to make a complete product. 
+
+
+Stuff that we'll most likely cut:
+
+* Multiple levels
+* Bossfights
+* More than three Cool Cat's to choose from
+
 ## Project Description 
 The purpose of the project is to make a game for the TTOW0211-221-game-development course. Each team member was assigned a spesific role and the project work will be done according to those roles. Team Nakkikissa is working on Cool Cat -a platformer - shooter that will revolutionize the platformer genre.
 
@@ -53,7 +61,7 @@ An uncatchable lazer dot that the player follows throughout the game.
 Jump from platform to platform.
 
 ### Example mechanic 3
-Pick up boosts.
+Pick up boosts for enhanced attributes and abilities.
 
 ## Story
 
