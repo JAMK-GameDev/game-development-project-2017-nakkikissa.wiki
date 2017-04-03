@@ -37,7 +37,7 @@ Because this project is a part of Jamk's TTOW0211-221-game-development course, t
 Stuff that we'll most likely cut:
 
 * Multiple levels
-* Bossfights
+* Bossfight(s)
 * More than three Cool Cat's to choose from
 
 ## Project Description 
