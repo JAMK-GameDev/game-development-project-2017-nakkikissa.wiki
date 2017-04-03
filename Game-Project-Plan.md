@@ -22,27 +22,54 @@ The team will be using Slack to communicate. The team will also use Trello.
 
 ### Task list
 
-| Job | Assignee | Done |
+| Job | Assignee | OK/NOK |
 |------|------|-------|
-| Enemy logic | Samuli |  |
-| Camera/Red Dot | Hanna |  |
-| Jumping | Markus |  |
-| Shooting | Markus |  |
-| Bossfight | ------ |  |
-| Power Ups | ------ |  |
-|UI|------||
-|Ammo count and reloading|------||
-|Music|Samuli||
-|Sound effects|Mikko||
-|Game slowdown by damage|------||
-|Level(s)|Santeri||
-|Graphics|Miro||
-
-
+| Enemy logic | Samuli | NOK |
+| Camera/Red Dot | Hanna | NOK |
+| Jumping | Markus | NOK |
+| Shooting | Markus | NOK |
+| Bossfight | ------ | NOK |
+| Power Ups | ------ | NOK |
+|UI|------|NOK|
+|Ammo count and reloading|------|NOK|
+|Music|Samuli|NOK|
+|Sound effects|Mikko|NOK|
+|Game slowdown by damage|------|NOK|
+|Level(s)|Santeri|NOK|
+|Graphics|Miro|NOK|
+|Documentation|Mikko|NOK|
 
 ![jee](https://github.com/JAMK-GameDev/game-development-project-2017-nakkikissa/blob/master/Capture.PNG)
 
-### Risk management
+## Project Scope
+The team's objective is to make Cool Cat as finalized as possible in the given time frame. The delivered end product will at least have one playable level which includes catnip for the player to pick up, rats to shoot and platforms to jump on to as well as a red dot to follow as a main objective. 
+
+### Assets Needed
+Computers, software(Unity, Visual Studio, ...), version control, contraptions for making artwork and music.
+
+### Milestones
+1. First github push--28.3
+2. 
+3.
+
+### Technical requirements
+* The game must meet the requirements for the TTOW0211-221-game-development course.
+
+### Limits and exclusions
+Because this project is a part of Jamk's TTOW0211-221-game-development course, the team will not have time to make a complete product. 
+
+
+Stuff that we'll most likely cut:
+
+* Multiple levels
+* Bossfight(s)
+* More than three Cool Cat's to choose from
+
+## Project Description 
+The purpose of the project is to make a game for the TTOW0211-221-game-development course. Each team member was assigned a spesific role and the project work will be done according to those roles. Team Nakkikissa is working on Cool Cat -a platformer - shooter that will revolutionize the platformer genre.
+
+
+## Risk management
 
 | RiskID| Description | Severity | Probability | Consequences |
 |-------|-------------|----------|-------------|--------------|
