@@ -26,7 +26,6 @@ The team will be using Slack to communicate. The team will also use Trello.
 |------|------|-------|
 | Enemy logic | Samuli | NOK |
 | Camera/Red Dot | Hanna | NOK |
-| Jumping | Markus | NOK |
 | Shooting | Markus | NOK |
 | Bossfight | ------ | NOK |
 | Power Ups | ------ | NOK |
