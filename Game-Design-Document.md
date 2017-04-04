@@ -85,3 +85,5 @@ Pick up boosts for enhanced attributes and abilities.
 ## Animation
 
 ## Schedule
+
+This game project follows the schedule for Jamk's TTOW0211-221-game-development course; game presentations are scheduled for april 24th.
