@@ -64,21 +64,22 @@ Pick up boosts for enhanced attributes and abilities.
 
 ## Sound and Music
 
-### Player Sound Effects
+### In-game Sound Effects
 
 * Jump
 * Hurt
 * Death
 * Collect catnip
-* Gunshots
-* Rat noises
+* Gunshot
+* Enemy gunshot
 * Reload
+* Rat growls
 
 ### UI Sound effects
 
 * Menu Movement
 * Menu Selection
-* Changing character skins
+
 
 ## Code
 
