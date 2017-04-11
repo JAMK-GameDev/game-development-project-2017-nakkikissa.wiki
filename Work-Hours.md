@@ -1,5 +1,5 @@
 
-### Hanna
+## Hanna
 
 | Hours spent | Date | Work |
 |------|------|------|
@@ -8,7 +8,7 @@
 **Total:** 8h
 
 
-### Santeri
+## Santeri
 
 | Hours spent | Date | Work |
 |------|------|------|
@@ -16,7 +16,7 @@
 
 **Total:** 8h
 
-### Markus
+## Markus
 
 | Hours spent | Date | Work |
 |------|------|------|
@@ -24,7 +24,7 @@
 
 **Total:** 8h
 
-### Samuli
+## Samuli
 
 | Hours spent | Date | Work |
 |------|------|------|
@@ -32,7 +32,7 @@
 
 **Total:** 8h
 
-### Miro
+## Miro
 
 | Hours spent | Date | Work |
 |------|------|------|
@@ -40,7 +40,7 @@
 
 **Total:** 8h
 
-### Mikko
+## Mikko
 
 | Hours spent | Date | Work |
 |------|------|------|
