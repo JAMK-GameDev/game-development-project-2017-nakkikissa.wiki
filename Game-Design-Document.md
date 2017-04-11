@@ -2,11 +2,12 @@
 
 ## Overview
 
-This is the game design document for development team Nakkikissa's CoolCat, a revolutionary platformer - shooter. Cool Cat follows Cool Cat, our hero and main character. The percieved main objective is to catch the ever annoying red dot that has been tormenting Cool Cat and all cats world wide. As the game progresses, the real villain will be revealed.
+This is the game design document for development team Nakkikissa's Cool Cat, a revolutionary platformer - shooter. Cool Cat follows Cool Cat, our hero and main character. The percieved main objective is to catch the ever annoying red dot that has been tormenting Cool Cat and all cats world wide. As the game progresses, the real villain will be revealed.
 
 ## Theme / Setting / Genre
 
-The game is an animal-themed story-driven 2D platformer-shooter set in a dark city full of dangers.
+The overall feel of time and place in CoolCat should immediately conjure associations with a rat infested city full of dangers, a town where crime is running rampant and any attempts at having a normal life require heroism. The streets haven't been safe for a long time, especially for a cat. 
+
 
 ## Core Gameplay Mechanics 
 The player is able to shoot incoming enemies with a gun. All levels contain different amounts of pick up items for the player to gather. These pick ups will act as different boosts and effects that will give Cool Cat some unique abilities and boost his/her attributes. As a platformer, the game will have core elements from the platformer genre eg. jumping on platforms, deadly gaps to fall into, and a plethora of enemies trying to kill you. Additionally, all levels will scroll automatically so if you can't keep up, you die. The funniest mechanic however is the uncatchable red dot that torments Cool Cat. 
@@ -25,11 +26,25 @@ Cool Cat is a modern day hero and our protagonist. He likes to chill in his apar
 
 These pests won't stop harrasing Cool Cat. They are hired mercenaries out to kill you. They seem to be hired by an unknown foe with a lazer pointer.
 
+## Objects and collectibles
+
+### Catnip
+
+The effects of catnip are well known to all catkind. Even though it's still illegal, badass cats still indulge. Catnip increases CoolCat's speed and reflexes.
+
+### Falling platforms
+
+A platform that falls once CoolCat steps on it.
 
 ## Targeted platforms
 
 PC/WebGL
 
+## System requirements
+
+* OS: Windows XP SP2, Mac OS X 10.8, Ubuntu 12.4, SteamOS
+* Graphics: DX9 (shader model 3.0) or DX11 with feature level 9.3 capabilities
+* CPU: SSE2 instruction set support
 
 ## Mechanics and gameplay
 
@@ -61,6 +76,9 @@ Pick up boosts for enhanced attributes and abilities.
 ### 2D
 
 [Some concept art](https://jamk-it.slack.com/files/hannaahonen/F4J1WAX2Q/img_20170314_124037.jpg)
+
+
+[Concept art gif](http://student.labranet.jamk.fi/~H8827/CatLennon2.gif)
 
 ## Sound and Music
 
