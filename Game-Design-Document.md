@@ -32,6 +32,14 @@ These pests won't stop harrasing Cool Cat. They are hired mercenaries out to kil
 
 The effects of catnip are well known to all catkind. Even though it's still illegal, badass cats still indulge. Catnip increases CoolCat's speed and reflexes.
 
+### Catnip 2
+
+asdasdasd
+
+### Catnip 3
+
+asdasdasd
+
 ### Falling platforms
 
 A platform that falls once CoolCat steps on it.
