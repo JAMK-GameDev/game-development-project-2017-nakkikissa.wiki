@@ -28,11 +28,11 @@ The team will be using Slack to communicate. The team will also use Trello.
 | Enemy logic | Samuli | OK |
 | Camera | Hanna | OK |
 | Shooting | Markus | NOK |
-| Bossfight | ------ | NOK |
-| Power Ups | ------ | OK |
-|UI|------|NOK|
+| Bossfight | Samuli | OK |
+| Power Ups | Hanna | OK |
+|UI| Hanna |OK|
 |Ammo count and reloading|------|NOK|
-|Music|Samuli|OK|
+|Music|Mikko|OK|
 |Sound effects|Mikko|OK|
 |Game slowdown by damage|------|NOK|
 |Level(s)|Santeri|NOK|
