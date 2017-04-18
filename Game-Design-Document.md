@@ -18,7 +18,7 @@ Them: Pesky rats out to ruin everyone's life. Someone has been arming them with 
 CoolCat is a fast paced 2d platform-shooter focusing on action and mayhem. The game is set in a dark city environment that could be a parallel universe to the east coast of the USA in the late 80's, except that felines evolved to be the superior species.  
 
 
-The player must not only eliminate swarms of rats but also jump over hurdles and platforms to get to his/her destination. CoolCat will also have powerup's along the way to make him stronger. 
+The player must not only eliminate swarms of rats but also jump over hurdles and platforms while trying to survive the endless barrage of bazooka fire laid on him by his rat enemies to get to his/her destination. The player has at his or her disposal an array of power ups to spice up the gameplay and make the experience more fun.
 
 ## Theme / Setting / Genre
 
@@ -48,13 +48,13 @@ These pests won't stop harrasing Cool Cat. They are hired mercenaries out to kil
 
 The effects of catnip are well known to all catkind. Even though it's still illegal, badass cats still indulge. Catnip increases CoolCat's speed and reflexes.
 
-### Catnip 2
+### Catnip freeze
 
-asdasdasd
+This catnip strain makes CoolCat so cool, his enemies freeze and stop firing their weapons. 
 
-### Catnip 3
+### Catnip  super jump
 
-asdasdasd
+This catnip strain makes CoolCat jump higher than most cats could imagine.
 
 ### Falling platforms
 
@@ -64,7 +64,7 @@ A platform that falls once CoolCat steps on it.
 
 PC/WebGL
 
-## System requirements
+## Minimum System requirements
 
 * OS: Windows XP SP2, Mac OS X 10.8, Ubuntu 12.4, SteamOS
 * Graphics: DX9 (shader model 3.0) or DX11 with feature level 9.3 capabilities
@@ -79,10 +79,10 @@ PC/WebGL
 * Space and W = Jump
 * Mouse = Aiming
 * Mouse left button = Shoot 
-* Ctrl = Use speed boost
+
 
 ### Example mechanic 1
-An uncatchable lazer dot that the player follows throughout the game.
+Shoot enemies with CoolCat's high powered gun, the Rat Exterminator.
 
 ### Example mechanic 2
 Jump from platform to platform.
@@ -106,6 +106,8 @@ Pick up boosts for enhanced attributes and abilities.
 
 ## Sound and Music
 
+For the best performance, Unity recommends .wav files. All sound effects were recorded with Reaper.
+
 ### In-game Sound Effects
 
 * Jump
@@ -122,11 +124,14 @@ Pick up boosts for enhanced attributes and abilities.
 * Menu Movement
 * Menu Selection
 
+## Visual Art
 
-## Code
+CoolCat uses .png files for graphics models and .anim files for animation.
 
-## Animation
+## Code 
+
+All code was written in C#.
 
 ## Schedule
 
-This game project follows the schedule for Jamk's TTOW0211-221-game-development course; game presentations are scheduled for april 24th.
+This game project follows the schedule for Jamk's TTOW0211-221-game-development course; game presentations are scheduled for april 25th.
