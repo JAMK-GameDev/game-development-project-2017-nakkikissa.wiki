@@ -14,7 +14,7 @@ The objective is to create a 2D-platformer using Unity.
 | Malm Markus | Programmer | markus.malm@gmail.com |
 | Nousiainen Miro | Artist | h9547@student.jamk.fi |
 | Rasmus Samuli | Programmer | h9577@student.jamk.fi |
-| Taponen Santeri | Game designer | santeri.taponen@gmail.com |
+| Taponen Santeri | Game designer | santeritaponen@gmail.com |
 | Tella Mikko | Project manager | h8827@student.jamk.fi |
 
 ### Communication plan
@@ -25,7 +25,7 @@ The team will be using Slack to communicate. The team will also use Trello.
 
 | Job | Assignee | OK/NOK |
 |------|------|-------|
-| Enemy logic | Samuli | OK |
+| Rat logic | Samuli | OK |
 | Camera | Hanna | OK |
 | Shooting | Markus | NOK |
 | Bossfight | Samuli | OK |
@@ -37,7 +37,9 @@ The team will be using Slack to communicate. The team will also use Trello.
 |Game slowdown by damage|------|NOK|
 |Level(s)|Santeri|NOK|
 |Graphics|Miro|NOK|
-|Documentation|Mikko|NOK|
+|Documentation|Mikko|OK|
+
+[Work Hours](https://github.com/JAMK-GameDev/game-development-project-2017-nakkikissa/wiki/Work-Hours)
 
 
 
