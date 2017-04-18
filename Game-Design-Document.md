@@ -4,6 +4,22 @@
 
 This is the game design document for development team Nakkikissa's Cool Cat, a revolutionary platformer - shooter. Cool Cat follows Cool Cat, our hero and main character. The percieved main objective is to catch the ever annoying red dot that has been tormenting Cool Cat and all cats world wide. As the game progresses, the real villain will be revealed.
 
+# Game Concept
+
+## Introduction
+
+You: the lazy cat on catnip, armed with a big gun and motivated enough to hunt down your enemies and find the main perpetrator. 
+
+
+Them: Pesky rats out to ruin everyone's life. Someone has been arming them with bazookas lately and we have to find out who.
+
+## Description
+
+CoolCat is a fast paced 2d platform-shooter focusing on action and mayhem. The game is set in a dark city environment that could be a parallel universe to the east coast of the USA in the late 80's, except that felines evolved to be the superior species.  
+
+
+The player must not only eliminate swarms of rats but also jump over hurdles and platforms to get to his/her destination. CoolCat will also have powerup's along the way to make him stronger. 
+
 ## Theme / Setting / Genre
 
 The overall feel of time and place in CoolCat should immediately conjure associations with a rat infested city full of dangers, a town where crime is running rampant and any attempts at having a normal life require heroism. The streets haven't been safe for a long time, especially for a cat. 
