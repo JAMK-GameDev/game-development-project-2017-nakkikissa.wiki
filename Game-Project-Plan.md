@@ -1,4 +1,5 @@
-## CoolCat-game (wip)
+## CoolCat-game 
+
 
 
 ### Project objectives
@@ -24,21 +25,21 @@ The team will be using Slack to communicate. The team will also use Trello.
 
 | Job | Assignee | OK/NOK |
 |------|------|-------|
-| Enemy logic | Samuli | NOK |
-| Camera/Red Dot | Hanna | NOK |
+| Enemy logic | Samuli | OK |
+| Camera | Hanna | OK |
 | Shooting | Markus | NOK |
 | Bossfight | ------ | NOK |
-| Power Ups | ------ | NOK |
+| Power Ups | ------ | OK |
 |UI|------|NOK|
 |Ammo count and reloading|------|NOK|
-|Music|Samuli|NOK|
-|Sound effects|Mikko|NOK|
+|Music|Samuli|OK|
+|Sound effects|Mikko|OK|
 |Game slowdown by damage|------|NOK|
 |Level(s)|Santeri|NOK|
 |Graphics|Miro|NOK|
 |Documentation|Mikko|NOK|
 
-![jee](https://github.com/JAMK-GameDev/game-development-project-2017-nakkikissa/blob/master/Capture.PNG)
+
 
 ## Project Scope
 The team's objective is to make Cool Cat as finalized as possible in the given time frame. The delivered end product will at least have one playable level which includes catnip for the player to pick up, rats to shoot and platforms to jump on to as well as a red dot to follow as a main objective. 
@@ -48,8 +49,8 @@ Computers, software(Unity, Visual Studio, ...), version control, contraptions fo
 
 ### Milestones
 1. First github push--28.3
-2. 
-3.
+2. Game reached a playable state--11.4
+3. Game presentation in the auditorium of Dynamo--25.4
 
 ### Technical requirements
 * The game must meet the requirements for the TTOW0211-221-game-development course.
