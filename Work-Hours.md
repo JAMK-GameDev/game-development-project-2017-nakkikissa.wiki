@@ -58,8 +58,9 @@
 |6|12.4.2017|Project work (enemy fix, added boss prototype)|
 |8|17.4.2017|Coding|
 |8|18.4.2017|Coding|
+|8|20.4.2017|Coding (Boss moving, shootin etc.)|
 
-**Total:** 108h
+**Total:** 116h
 
 ## Miro
 
