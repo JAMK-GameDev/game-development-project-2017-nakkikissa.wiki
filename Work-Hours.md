@@ -41,9 +41,25 @@
 
 | Hours spent | Date | Work |
 |------|------|------|
-|8|9.1.2017| Setup |
+|8|6.3.2017| Setup |
+|8|7.3.2017| GameIDea |
+|4|13.3.2017|Post mortem analysis|
+|5|14.3.2017|Documentation|
+|8|20.3.2017|Setting up workspace and start coding|
+|5|21.3.2017|Project Work|
+|2|27.3.2017|Project Work|
+|2|28.3.2017|Project Work|
+|7|1.4.2017|Project Work (making enemy prefab)|
+|7|3.4.2017|Project Work (Enemy ai moving)|
+|8|4.4.2017|Project Work (Enemy ai turning)|
+|8|5.5.2017| repaired enemy prefab & added shooting
+|8|10.4.2017|Project Work (Timed enemy shooting, added hp, bullet controlling, menu )|
+|6|11.4.2017|Project Work|
+|6|12.4.2017|Project work (enemy fix, added boss prototype)|
+|8|17.4.2017|Coding|
+|8|18.4.2017|Coding|
 
-**Total:** 8h
+**Total:** 108h
 
 ## Miro
 
