@@ -39,9 +39,22 @@
 
 | Hours spent | Date | Work |
 |------|------|------|
-|8|9.1.2017| Setup |
+|8|6.3.2017| Setup |
+|8|7.3.2017| Team formation and main idea |
+|4|13.3.2017| Post mortem analysis |
+|4|14.3.2017| Documentation |
+|4|20.3.2017| Art study |
+|4|21.3.2017| Art study |
+|4|27.3.2017| Graphics / More studying |
+|4|28.3.2017| Player art |
+|4|3.4.2017| Player art |
+|4|4.4.2017| Player art |
+|4|10.4.2017| Enemy art |
+|4|11.4.2017| Enemy art |
+|3|18.4.2017| PowerUps / Bullet |
+|3|21.4.2017| Background / Platform |
 
-**Total:** 8h
+**Total:** 62h
 
 ## Mikko
 
