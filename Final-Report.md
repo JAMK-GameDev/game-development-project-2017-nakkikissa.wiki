@@ -21,4 +21,8 @@ Because we didn't have enough time our final product wasn't so good what we thou
 
 ### Hanna self-evaluation
 
-During the course, I learn to use Unity and some C# scripting. Unity was simply and fun to use. The most difficult part was to start the project and forgot OOP programming rules, so scripting was new to me. Also, I learned project working and some new things about games and graphics. I think the course was too short to make a game and that was one reason why the motivation wasn't so high. I think 3 would be suitable grade.
+During the course, I learn to use Unity and some C# scripting. Unity was simple and fun to use. The most difficult part was to start the project and forgot OOP programming rules, so scripting was new to me. Also, I learned project working and some new things about games and graphics. I think the course was too short to make a game and that was one reason why the motivation wasn't so high. I think 3 would be suitable grade.
+
+### Santeri self-evaluation
+
+During the course, I learned a lot about using Unity and game design. Unity is a simple tool to use and I may use it in the future to make games myself. Starting the project and finding a game idea were probably the hardest parts in the project. The course was a bit too short to make a full fledged game and the final product ended up being a prototype. Still, I feel that the our game was the best product we could make in the given amount of time. There are still a few bugs. I believe 3 is a suitable grade for the course.
