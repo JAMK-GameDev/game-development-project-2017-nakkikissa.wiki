@@ -18,10 +18,10 @@
 |8|17.4.2017|Coding|
 |8|18.4.2017|Coding|
 |2|23.4.2017|Project work|
-|5|24.4.2017|Project work|
+|8|24.4.2017|Project work|
 |1|25.4.2017|Presentation|
 
-**Total:** 90h
+**Total:** 93h
 
 
 ## Santeri
