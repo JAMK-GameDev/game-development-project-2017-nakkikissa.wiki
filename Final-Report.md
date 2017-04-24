@@ -4,6 +4,9 @@ Final report (lessons learned; post-mortem): what did you learn, what went wrong
 
 ## Post-mortem
 
+### what went wrong
+* Not enough time to complete the project
+* We didn't have any real artist, who have done graphics before
 
 
 ## Self-evaluations
