@@ -3,6 +3,7 @@
 Final report (lessons learned; post-mortem): what did you learn, what went wrong, what went right => best practices; self-evaluation (process, outcomes); improvement suggestions (for yourselves and for this course); self-evaluation (grade for the project group and, if you want to emphasize the effort of someone or for some other reason to divide the grade, personal grade suggestions; and continuation plan: what shall you do next (new platforms, levels etc.)
 
 ## Post-mortem
+
 ### What went right
 * Communication 
 * The idea was good
@@ -12,7 +13,9 @@ Final report (lessons learned; post-mortem): what did you learn, what went wrong
 ### What went wrong
 * Not enough time to complete the project
 * We didn't have any real artist, who have done graphics before
-* Bad final product
+
+### Summary
+Because we didn't have enough time our final product wasn't so good what we thought about. The course was simply too short. Of course we could have made a better schedule and organised better who will done what and when.   
 
 ## Self-evaluations
 
