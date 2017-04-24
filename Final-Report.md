@@ -15,7 +15,7 @@ Final report (lessons learned; post-mortem): what did you learn, what went wrong
 * We didn't have any real artist, who have done graphics before
 
 ### Summary
-Because we didn't have enough time our final product wasn't so good what we thought about. The course was simply too short. Of course we could have made a better schedule and organised better who will done what and when.   
+Because we didn't have enough time our final product wasn't so good what we thought about. The course was simply too short. Of course we could have made a better schedule and organised better who will done what and when.
 
 ## Self-evaluations
 
