@@ -39,3 +39,7 @@ During the course, I learn to use Unity and some C# scripting. Unity was simple 
 ### Santeri self-evaluation
 
 During the course, I learned a lot about using Unity and game design. Unity is a simple tool to use and I may use it in the future to make games myself. Starting the project and finding a game idea were probably the hardest parts in the project. The course was a bit too short to make a full fledged game and the final product ended up being a prototype. Still, I feel that the our game was the best product we could make in the given amount of time. There are still a few bugs. I believe 3 is a suitable grade for the course.
+
+### Mikko self-evalutation
+
+During the course, I learned some c# scripting as well as using unity. My job as far as the game devolpement went was to make and code the sound fx. I did this at home using a singers microphone and reaper software. My role was also to lead the team as a project manager. As the rest of my group was motivated enough, i did not see any reason to boss anyone around. All of the decisions as far as group roles and work go, were done together with the group. I was in charge of the documentation as well and i think i did a fine job for a project this size. Also the scripting and sound fx i did play well and clearly. I believe 4 is a fine number for the course.
