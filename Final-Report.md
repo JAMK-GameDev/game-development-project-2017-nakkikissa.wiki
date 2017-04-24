@@ -6,7 +6,8 @@ Final report (lessons learned; post-mortem): what did you learn, what went wrong
 ### What went right
 * Communication 
 * The idea was good
-* Peoject managment
+* Project management
+* Our group had a good spirit
 
 ### What went wrong
 * Not enough time to complete the project
