@@ -4,7 +4,7 @@ Final report (lessons learned; post-mortem): what did you learn, what went wrong
 
 ## Post-mortem
 
-Our group first Post-mortem analysis:
+### Our group first Post-mortem analysis:
 
 * No motivation to finish the project
 * Not enough talent
