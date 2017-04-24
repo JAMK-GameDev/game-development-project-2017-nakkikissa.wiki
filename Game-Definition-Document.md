@@ -1,1 +1,0 @@
-Game definition document(s) (1-3 pages) (also called synopsis): list the different ideas from your team and illustrate at least the following in order to decide which game idea would be the best:
