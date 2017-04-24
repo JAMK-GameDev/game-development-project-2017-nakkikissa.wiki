@@ -2,6 +2,10 @@
 
 Final report (lessons learned; post-mortem): what did you learn, what went wrong, what went right => best practices; self-evaluation (process, outcomes); improvement suggestions (for yourselves and for this course); self-evaluation (grade for the project group and, if you want to emphasize the effort of someone or for some other reason to divide the grade, personal grade suggestions; and continuation plan: what shall you do next (new platforms, levels etc.)
 
-## Hanna self-evaluation
+## Post-mortem analysis
+
+## Self-evaluations
+
+### Hanna self-evaluation
 
 During the course, I learn to use Unity and some C# scripting. Unity was simply and fun to use. The most difficult part was to start the project and forgot OOP programming rules, so scripting was new to me. Also, I learned project working and some new things about games and graphics. I think the course was too short to make a game and that was one reason why the motivation wasn't so high. I think 3 would be suitable grade.
