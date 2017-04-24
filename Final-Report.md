@@ -4,6 +4,19 @@ Final report (lessons learned; post-mortem): what did you learn, what went wrong
 
 ## Post-mortem
 
+Our group first Post-mortem analysis:
+
+* No motivation to finish the project
+* Not enough talent
+* Not enough time to complete the project
+* The idea or the features are too complicated
+* Miscommunication
+* Parts of production toolchain stop working
+* Bad marketing
+* Bad final product
+* Maintenance after release
+* Run out of resources
+
 ### What went right
 * Communication 
 * The idea was good
