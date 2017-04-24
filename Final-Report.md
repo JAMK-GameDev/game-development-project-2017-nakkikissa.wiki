@@ -43,3 +43,7 @@ During the course, I learned a lot about using Unity and game design. Unity is a
 ### Mikko self-evalutation
 
 During the course, I learned some c# scripting as well as using unity. My job as far as the game devolpement went was to make and code the sound fx. I did this at home using a singers microphone and reaper software. My role was also to lead the team as a project manager. As the rest of my group was motivated enough, i did not see any reason to boss anyone around. All of the decisions as far as group roles and work go, were done together with the group. I was in charge of the documentation as well and i think i did a fine job for a project this size. Also the scripting and sound fx i did play well and clearly. I believe 4 is a fine number for the course.
+
+### Samuli self-evalutation
+
+During the course, I learned how unity works, how to do animations in unity, C# scripting, how to build 2d game and much more. I was one of the coders and my area of responsibilities were for example, making of enemy shooting and moving AI, making of boss shooting and moving AI, animating the hero and enemies. Because we didn’t have much time to make this game it’s only a demo version and there are bugs but it’s a good product considering the time we had. Next, we would have made for example: more levels, better menu scene and fixed the bugs. I believe that number 4 would be suitable grade.
