@@ -25,9 +25,26 @@
 
 | Hours spent | Date | Work |
 |------|------|------|
-|8|9.1.2017| Setup |
+|8|6.3.2017| Setup |
+|8|7.3.2017| Game idea and forming a team |
+|4|13.3.2017| Post-mortem analysis |
+|5|14.3.2017| Documentation and game pitch |
+|8|20.3.2017|Setting up workspace and start level design|
+|5|21.3.2017|Game/Level design|
+|2|27.3.2017|Game/Level design|
+|2|28.3.2017|Game/Level design|
+|4|1.4.2017|Project Work |
+|4|3.4.2017|Project Work |
+|5|4.4.2017|Project Work |
+|5|5.5.2017| Project work|
+|5|10.4.2017|Project Work |
+|3|11.4.2017|Project Work|
+|3|12.4.2017|Project work |
+|5|17.4.2017|Project work|
+|5|18.4.2017|Project work|
+|5|20.4.2017|Project work|
 
-**Total:** 8h
+**Total:** 86h
 
 ## Markus
 
