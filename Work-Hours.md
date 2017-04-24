@@ -8,17 +8,20 @@
 |4|13.3.2017|Post mortem analysis|
 |5|14.3.2017|Documentation|
 |8|20.3.2017|Setting up workspace and start coding|
-|5|21.3.2017|Project Work|
+|6|21.3.2017|Project Work|
 |2|27.3.2017|Project Work|
 |2|28.3.2017|Project Work|
 |4|3.4.2017|Project Work|
 |5|4.4.2017|Project Work|
-|4|10.4.2017|Project Work|
+|8|10.4.2017|Project Work|
 |6|11.4.2017|Project Work|
 |8|17.4.2017|Coding|
 |8|18.4.2017|Coding|
+|2|23.4.2017|Project work|
+|5|24.4.2017|Project work|
+|1|25.4.2017|Presentation|
 
-**Total:** 77h
+**Total:** 90h
 
 
 ## Santeri
@@ -43,6 +46,7 @@
 |5|17.4.2017|Project work|
 |5|18.4.2017|Project work|
 |5|20.4.2017|Project work|
+
 
 **Total:** 86h
 
