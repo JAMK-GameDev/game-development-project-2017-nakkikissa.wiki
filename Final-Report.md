@@ -50,3 +50,7 @@ During the course, I learned some c# scripting as well as using unity. My job as
 ### Samuli self-evalutation
 
 During the course, I learned how unity works, how to do animations in unity, C# scripting, how to build 2d game and much more. I was one of the coders and my area of responsibilities were for example, making of enemy shooting and moving AI, making of boss shooting and moving AI, animating the hero and enemies. Because we didn’t have much time to make this game it’s only a demo version and there are bugs but it’s a good product considering the time we had. Next, we would have made for example: more levels, better menu scene and fixed the bugs. I believe that number 4 would be suitable grade.
+
+### Markus self-evalution
+
+During the course i learned to use unity and C# to create simple 2d platforming game. I learned about different ways to handle shooting an collision detection (raycast, and physical objects as bullets). I got more experience in project work, and especially in game development related project. I feel that we only understood how limited amount of time we had right at end, so the final product is riddled with bugs and issues you'd expect find in someones first independent game project. Things like how the sprites should be flipped when facing different directions with rotating arm/gun was surprisingly hard to make to look right. I think 3 would be a suitable grade.
