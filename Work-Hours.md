@@ -55,8 +55,31 @@
 | Hours spent | Date | Work |
 |------|------|------|
 |8|9.1.2017| Setup |
+|4|13.3.2017| Post mortem analysis|
+|4|14.3.2017|Documentation|
+|8|20.3.2017|Setting up workspace and start coding|
+|4|21.3.2017|Project work|
+|4|27.3.2017|Project work|
+|5|28.3.2017|Project work|
+|4|3.4.2017|Project work|
+|4|4.4.2017|Project work|
+|2|10.4.2017|Project work|
+|4|11.4.2017|Project work|
+|3|14.4.2017|Project work|
+|2|15.4.2017|Project work|
+|6|17.4.2017|Project work|
+|6|18.4.2017|Project work|
+|2|19.4.2017|Project work|
+|2|19.4.2017|Project work|
+|3|21.4.2017|Project work|
+|4|22.4.2017|Project work|
+|1|23.4.2017|Project work|
+|5|24.4.2017|Project work|
+|1|25.4.2017|Presentation|
 
-**Total:** 8h
+
+
+**Total:** 86h
 
 ## Samuli
 
