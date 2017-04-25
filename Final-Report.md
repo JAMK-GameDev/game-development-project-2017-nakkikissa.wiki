@@ -54,3 +54,7 @@ During the course, I learned how unity works, how to do animations in unity, C# 
 ### Markus self-evalution
 
 During the course i learned to use unity and C# to create simple 2d platforming game. I learned about different ways to handle shooting an collision detection (raycast, and physical objects as bullets). I got more experience in project work, and especially in game development related project. I feel that we only understood how limited amount of time we had right at end, so the final product is riddled with bugs and issues you'd expect find in someones first independent game project. Things like how the sprites should be flipped when facing different directions with rotating arm/gun was surprisingly hard to make to look right. I think 3 would be a suitable grade.
+
+### Miro self-evaluation
+
+During the course I learned to use Adobe Photoshop and a drawing tablet to create graphics for a simple 2D platforming game. Having so little time and no previous experience in making any kind of 2D graphics shows in the final game assets. If we had had the whole semester to make the game I would have had more time to study and practice making graphics for the game. But overall I'm happy about the outcome of the graphics. I got more experience in project work and in game development project especially. I think 3 would be a suitable grade for my awful graphics.
