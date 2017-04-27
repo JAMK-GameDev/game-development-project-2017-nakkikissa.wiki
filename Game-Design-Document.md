@@ -96,6 +96,8 @@ Pick up boosts for enhanced attributes and abilities.
 
 [Paper prototype](https://www.youtube.com/watch?v=UtswV7eoRaA)
 
+[Gameplay video](https://www.youtube.com/watch?v=FoM61vvLLBM&feature=youtu.be)
+
 
 ### 2D
 
