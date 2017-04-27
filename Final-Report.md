@@ -15,6 +15,10 @@
 * Maintenance after release
 * Run out of resources
 
+
+## Final Post-mortem
+in hindsight we could have made a better schedule for the team. Now it was too voluntary, which left the game pretty bare. Group roles were assigned well though and what everyone had to do was pretty clear. Because we didn't have enough time our final product wasn't so good what we thought about. The course was simply too short. Of course we could have made a better schedule and organised better who will done what and when.
+
 ### What went right
 * Communication 
 * The idea was good
@@ -24,12 +28,6 @@
 ### What went wrong
 * Not enough time to complete the project
 * We didn't have any real artist, who have done graphics before
-
-### Summary
-Because we didn't have enough time our final product wasn't so good what we thought about. The course was simply too short. Of course we could have made a better schedule and organised better who will done what and when.
-
-### Final Post-mortem
-in hindsight we could have made a better schedule for the team. Now it was too voluntary, which left the game pretty bare. Group roles were assigned well though and what everyone had to do was pretty clear. 
 
 ## Self-evaluations
 
