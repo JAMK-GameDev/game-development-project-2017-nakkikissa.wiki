@@ -130,6 +130,20 @@ For the best performance, Unity recommends .wav files. All sound effects were re
 
 CoolCat uses .png files for graphics models and .anim files for animation.
 
+
+![body](https://github.com/JAMK-GameDev/game-development-project-2017-nakkikissa/blob/master/ASSets/Body2.png)
+![boss](https://github.com/JAMK-GameDev/game-development-project-2017-nakkikissa/blob/master/ASSets/FlyRat.png)
+![catnip](https://github.com/JAMK-GameDev/game-development-project-2017-nakkikissa/blob/master/ASSets/Joint.png)
+
+
+![superjump](https://github.com/JAMK-GameDev/game-development-project-2017-nakkikissa/blob/master/ASSets/PowerupSuperJump.png)
+![superspeed](https://github.com/JAMK-GameDev/game-development-project-2017-nakkikissa/blob/master/ASSets/PowerupSuperSpeed.png)
+![rat](https://github.com/JAMK-GameDev/game-development-project-2017-nakkikissa/blob/master/ASSets/Rat.png)
+
+
+
+![ratexterminator](https://github.com/JAMK-GameDev/game-development-project-2017-nakkikissa/blob/master/CoolCat/Assets/Cat/Gun.png)
+
 ## Code 
 
 All code was written in C#.
