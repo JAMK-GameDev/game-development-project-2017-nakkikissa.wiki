@@ -24,10 +24,15 @@ in hindsight we could have made a better schedule for the team. Now it was too v
 * The idea was good
 * Project management
 * Our group had a good spirit
+* Roles
+ 
 
 ### What went wrong
 * Not enough time to complete the project
-* We didn't have any real artist, who have done graphics before
+* We didn't have any real artist, who has done graphics before
+* Time management
+* Loss of motivation in the middle of the course
+
 
 ## Self-evaluations
 
