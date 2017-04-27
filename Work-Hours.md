@@ -124,8 +124,9 @@
 |4|11.4.2017| Enemy art |
 |3|18.4.2017| PowerUps / Bullet |
 |3|21.4.2017| Background / Platform |
+|4|24.4.2017| Finishing touches / logo |
 
-**Total:** 62h
+**Total:** 66h
 
 ## Mikko
 
