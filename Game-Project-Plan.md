@@ -36,7 +36,7 @@ The team will be using Slack to communicate. The team will also use Trello.
 |Sound effects|Mikko|OK|
 |Game slowdown by damage|------|NOK|
 |Level(s)|Santeri|NOK|
-|Graphics|Miro|NOK|
+|Graphics|Miro|OK|
 |Documentation|Mikko|OK|
 
 [Work Hours](https://github.com/JAMK-GameDev/game-development-project-2017-nakkikissa/wiki/Work-Hours)
