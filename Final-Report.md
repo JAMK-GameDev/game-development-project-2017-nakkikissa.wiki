@@ -58,3 +58,7 @@ During the course i learned to use unity and C# to create simple 2d platforming 
 ### Miro self-evaluation
 
 During the course I learned to use Adobe Photoshop and a drawing tablet to create graphics for a simple 2D platforming game. Having so little time and no previous experience in making any kind of 2D graphics shows in the final game assets. If we had had the whole semester to make the game I would have had more time to study and practice making graphics for the game. But overall I'm happy about the outcome of the graphics. I got more experience in project work and in game development project especially. I think 3 would be a suitable grade for my awful graphics.
+
+## Continuation plan
+
+We will work on the next level and also bring the features that were originally planned.
