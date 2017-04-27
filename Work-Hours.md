@@ -142,11 +142,11 @@
 |4|4.4.2017|Tutorials on unity sound effect triggering|
 |8|5.4.2017|Coding|
 |4|10.4.2017|tutorials on sound triggering from pickups|
-|8|11.4.2017|Coding|
-|8|12.4.2017|GDD/GPP|
-|8|17.4.2017|Project work/beginning of the end|
-|8|18.4.2017|GDD/GPP, coding|
+|6|11.4.2017|Coding|
+|6|12.4.2017|GDD/GPP|
+|6|17.4.2017|Project work/beginning of the end|
+|6|18.4.2017|GDD/GPP, coding|
 |6|19.4.2017|2nd last project work meeting in 322b|
-|8|24.4.2017|Last project work meeting; final report, some coding, pwrpnt, youtube video|
+|6|24.4.2017|Last project work meeting; final report, some coding, pwrpnt, youtube video|
 
-**Total:** 102h
+**Total:** 92h
