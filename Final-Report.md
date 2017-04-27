@@ -28,7 +28,7 @@
 ### Summary
 Because we didn't have enough time our final product wasn't so good what we thought about. The course was simply too short. Of course we could have made a better schedule and organised better who will done what and when.
 
-### Post-mortem
+### Final Post-mortem
 in hindsight we could have made a better schedule for the team. Now it was too voluntary, which left the game pretty bare. Group roles were assigned well though and what everyone had to do was pretty clear. 
 
 ## Self-evaluations
