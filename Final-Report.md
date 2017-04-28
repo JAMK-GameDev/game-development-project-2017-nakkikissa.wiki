@@ -22,17 +22,22 @@ in hindsight we could have made a better schedule for the team. Now it was too v
 ### What went right
 * Communication 
 * The idea was good
-* Project management
+* Project cohesion
 * Our group had a good spirit
 * Roles
+* Setting up environments
+* Final week
+* Teamwork
  
 
 ### What went wrong
 * Not enough time to complete the project
 * We didn't have any real artist, who has done graphics before
 * Time management
-* Loss of motivation in the middle of the course
-
+* Slight loss of motivation in the middle of the course
+* Lack of true leadership
+* Some features left unfinished
+* Some features never made it to the release
 
 ## Self-evaluations
 
